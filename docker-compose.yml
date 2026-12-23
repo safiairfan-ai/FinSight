@@ -1,0 +1,12 @@
+services:
+  finsight-ai:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - research:/data
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+volumes:
+  research:

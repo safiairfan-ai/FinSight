@@ -1,0 +1,20 @@
+fastapi==0.121.3
+uvicorn==0.38.0
+pydantic==2.12.4
+SQLAlchemy==2.0.44
+httpx[socks]==0.28.1
+python-dotenv==1.2.1
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+xgboost-cpu==3.1.2 ; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.1.2 ; sys_platform != "linux" or platform_machine != "x86_64"
+yfinance==1.9.0
+pypdf==6.12.2
+python-docx==1.2.0
+defusedxml==0.7.1
+reportlab==4.4.10
+pytest==8.4.2
+anyio==4.11.0
